@@ -2051,9 +2051,9 @@
       "groom": "R02",
       "action": "向前步行",
       "candidate_sha256": "275eb3b8c617b778adc2b88429c5457302e6922f8634d07c8283f9a1a34c7990",
-      "sha256": "0f65f22187fa1879bc17ba76ff36d53f7c01e915fe3759b847e091e45937322f",
-      "video": "/media/cotw-bear-v4-t2-083/0f65f22187fa1879bc17ba76ff36d53f7c01e915fe3759b847e091e45937322f.mp4",
-      "published_video": "media/0f65f22187fa1879bc17ba76ff36d53f7c01e915fe3759b847e091e45937322f.mp4"
+      "sha256": "55bc8e1cbc5d4594c7c83bd4fe4bcebf24807045a6570544169bc2734ed0581d",
+      "video": "/media/cotw-bear-v4-t2-083/55bc8e1cbc5d4594c7c83bd4fe4bcebf24807045a6570544169bc2734ed0581d.mp4",
+      "published_video": "media/55bc8e1cbc5d4594c7c83bd4fe4bcebf24807045a6570544169bc2734ed0581d.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-084",
@@ -2277,5 +2277,5 @@
       "published_video": "media/e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79.mp4"
     }
   ],
-  "updated": "2026-12-08T10:06:57+00:00"
+  "updated": "2026-12-08T10:12:09+00:00"
 }
