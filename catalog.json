@@ -1401,9 +1401,9 @@
       "groom": "R07",
       "action": "警觉吠叫",
       "candidate_sha256": "c9a52d0c9a51e6c5c13f208665e0f06400395b02e58a963626e5592e1c86d446",
-      "sha256": "23ff9d473fb7e48f9cd7e2e8f72f0e148c5c0ceaa4ef2b98e28c92ad165b048a",
-      "video": "/media/cotw-bear-v4-t2-033/23ff9d473fb7e48f9cd7e2e8f72f0e148c5c0ceaa4ef2b98e28c92ad165b048a.mp4",
-      "published_video": "media/23ff9d473fb7e48f9cd7e2e8f72f0e148c5c0ceaa4ef2b98e28c92ad165b048a.mp4"
+      "sha256": "52692c1745250d7105d90925e4a0007adf658e8f46e2d1210e065135202ecdbc",
+      "video": "/media/cotw-bear-v4-t2-033/52692c1745250d7105d90925e4a0007adf658e8f46e2d1210e065135202ecdbc.mp4",
+      "published_video": "media/52692c1745250d7105d90925e4a0007adf658e8f46e2d1210e065135202ecdbc.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-034",
@@ -1856,9 +1856,9 @@
       "groom": "R04",
       "action": "原地理毛",
       "candidate_sha256": "7c56ea3cbde24962442d337e5a88b0d85bb7cda536afc2a66ddbead13b6c32c8",
-      "sha256": "20e25e259be9977f954d4a2efdedfa7bb2926b8bd47e965fb95367c910284ac0",
-      "video": "/media/cotw-bear-v4-t2-068/20e25e259be9977f954d4a2efdedfa7bb2926b8bd47e965fb95367c910284ac0.mp4",
-      "published_video": "media/20e25e259be9977f954d4a2efdedfa7bb2926b8bd47e965fb95367c910284ac0.mp4"
+      "sha256": "f416d2cdb1af314dcc8e098c2146b5928dac130df710692e9941c375a4d67b2e",
+      "video": "/media/cotw-bear-v4-t2-068/f416d2cdb1af314dcc8e098c2146b5928dac130df710692e9941c375a4d67b2e.mp4",
+      "published_video": "media/f416d2cdb1af314dcc8e098c2146b5928dac130df710692e9941c375a4d67b2e.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-069",
@@ -2277,5 +2277,5 @@
       "published_video": "media/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4"
     }
   ],
-  "updated": "2026-12-08T09:22:07+00:00"
+  "updated": "2026-12-08T09:33:37+00:00"
 }
