@@ -2272,10 +2272,10 @@
       "groom": "R10",
       "action": "向前步行",
       "candidate_sha256": "87b231fe0b0d7e1d9080416a1047041d55e1ee5994ce858d4f62c68a451142f2",
-      "sha256": "273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22",
-      "video": "/media/cotw-bear-v4-t2-100/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4",
-      "published_video": "media/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4"
+      "sha256": "e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79",
+      "video": "/media/cotw-bear-v4-t2-100/e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79.mp4",
+      "published_video": "media/e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79.mp4"
     }
   ],
-  "updated": "2026-12-08T09:33:37+00:00"
+  "updated": "2026-12-08T09:41:57+00:00"
 }
