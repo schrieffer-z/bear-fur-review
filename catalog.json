@@ -10,7 +10,7 @@
       "id": "T2",
       "planned": 100,
       "registered": 100,
-      "ready": 99
+      "ready": 100
     }
   ],
   "items": [
@@ -2186,6 +2186,19 @@
       "published_video": "media/9c168a7b7deb591b4979419f883a580a1e5c5b2ec698caa201cc1f59ce105a24.mp4"
     },
     {
+      "id": "cotw-bear-v4-t2-094",
+      "group": "T2",
+      "number": "094",
+      "body": "眼镜熊",
+      "coat": "浅色",
+      "groom": "R07",
+      "action": "由休息姿态起身",
+      "candidate_sha256": "4b0ee70214301af56e631ed7ea00efcb74147dfcd8434535d78cfbb2e8bc9cf1",
+      "sha256": "22277cd4132085b2ad3084759d27e81b66392af70afe9f6f179cfdba2a1c4725",
+      "video": "/media/cotw-bear-v4-t2-094/22277cd4132085b2ad3084759d27e81b66392af70afe9f6f179cfdba2a1c4725.mp4",
+      "published_video": "media/22277cd4132085b2ad3084759d27e81b66392af70afe9f6f179cfdba2a1c4725.mp4"
+    },
+    {
       "id": "cotw-bear-v4-t2-095",
       "group": "T2",
       "number": "095",
@@ -2264,5 +2277,5 @@
       "published_video": "media/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4"
     }
   ],
-  "updated": "2026-12-08T09:10:27+00:00"
+  "updated": "2026-12-08T09:13:37+00:00"
 }
