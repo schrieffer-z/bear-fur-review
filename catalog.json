@@ -10,7 +10,7 @@
       "id": "T2",
       "planned": 100,
       "registered": 100,
-      "ready": 90
+      "ready": 92
     }
   ],
   "items": [
@@ -2121,6 +2121,19 @@
       "published_video": "media/358909cff3522e7ba4c2469580c8c5251da7cd467befbd0edc5e9e33a68ea5b9.mp4"
     },
     {
+      "id": "cotw-bear-v4-t2-091",
+      "group": "T2",
+      "number": "091",
+      "body": "眼镜熊",
+      "coat": "花斑",
+      "groom": "R06",
+      "action": "向前步行",
+      "candidate_sha256": "7afe6940b4036901d72641392011122963308f43a9d9e3ac1a1909517d9f7b23",
+      "sha256": "97349b3342b6c61b68d776d6b18ea6c4952cd8c85e7a981b2d152864f9369f4f",
+      "video": "/media/cotw-bear-v4-t2-091/97349b3342b6c61b68d776d6b18ea6c4952cd8c85e7a981b2d152864f9369f4f.mp4",
+      "published_video": "media/97349b3342b6c61b68d776d6b18ea6c4952cd8c85e7a981b2d152864f9369f4f.mp4"
+    },
+    {
       "id": "cotw-bear-v4-t2-092",
       "group": "T2",
       "number": "092",
@@ -2147,6 +2160,19 @@
       "published_video": "media/51d35527f9ea73101c2543cdf50568a1af7003f77b8c7ed3c9dad144cdf44dc0.mp4"
     },
     {
+      "id": "cotw-bear-v4-t2-095",
+      "group": "T2",
+      "number": "095",
+      "body": "眼镜熊",
+      "coat": "暖红棕",
+      "groom": "R08",
+      "action": "由休息姿态起身",
+      "candidate_sha256": "370c44b93bef8576f3a9ccb2ae22b8b6a88e4b5176997ff83d7b5789bd1947d4",
+      "sha256": "de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289",
+      "video": "/media/cotw-bear-v4-t2-095/de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289.mp4",
+      "published_video": "media/de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289.mp4"
+    },
+    {
       "id": "cotw-bear-v4-t2-099",
       "group": "T2",
       "number": "099",
@@ -2160,5 +2186,5 @@
       "published_video": "media/fae9364d24660b879cdc66f30fc5a19e31e60755189c4b300c9f4fb34ba20391.mp4"
     }
   ],
-  "updated": "2026-12-08T08:22:58+00:00"
+  "updated": "2026-12-08T08:26:13+00:00"
 }
