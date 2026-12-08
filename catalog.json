@@ -1479,9 +1479,9 @@
       "groom": "R10",
       "action": "由休息姿态起身",
       "candidate_sha256": "6577cc7c8af4c411e942a0b4ff6fc82288ac646e538198506cb7ad481a3a12ab",
-      "sha256": "0387908875ee15437670bc21ffa5a343cc80af1a9834f4acbb341932d3786635",
-      "video": "/media/cotw-bear-v4-t2-039/0387908875ee15437670bc21ffa5a343cc80af1a9834f4acbb341932d3786635.mp4",
-      "published_video": "media/0387908875ee15437670bc21ffa5a343cc80af1a9834f4acbb341932d3786635.mp4"
+      "sha256": "0652bbc3ee5dcbe8e1a739f8ddc7391f4cc1c4c29b7738454175432ad1d764b7",
+      "video": "/media/cotw-bear-v4-t2-039/0652bbc3ee5dcbe8e1a739f8ddc7391f4cc1c4c29b7738454175432ad1d764b7.mp4",
+      "published_video": "media/0652bbc3ee5dcbe8e1a739f8ddc7391f4cc1c4c29b7738454175432ad1d764b7.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-040",
@@ -2277,5 +2277,5 @@
       "published_video": "media/e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79.mp4"
     }
   ],
-  "updated": "2026-12-08T10:12:09+00:00"
+  "updated": "2026-12-08T10:52:17+00:00"
 }
