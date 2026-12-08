@@ -2207,9 +2207,9 @@
       "groom": "R08",
       "action": "由休息姿态起身",
       "candidate_sha256": "370c44b93bef8576f3a9ccb2ae22b8b6a88e4b5176997ff83d7b5789bd1947d4",
-      "sha256": "de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289",
-      "video": "/media/cotw-bear-v4-t2-095/de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289.mp4",
-      "published_video": "media/de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289.mp4"
+      "sha256": "cb97e63681a34a2ed559470dd611155ce8b0c0340d91aa7b84804b3d23960b23",
+      "video": "/media/cotw-bear-v4-t2-095/cb97e63681a34a2ed559470dd611155ce8b0c0340d91aa7b84804b3d23960b23.mp4",
+      "published_video": "media/cb97e63681a34a2ed559470dd611155ce8b0c0340d91aa7b84804b3d23960b23.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-096",
@@ -2277,5 +2277,5 @@
       "published_video": "media/e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79.mp4"
     }
   ],
-  "updated": "2026-12-08T09:41:57+00:00"
+  "updated": "2026-12-08T09:44:06+00:00"
 }
