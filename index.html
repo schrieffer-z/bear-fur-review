@@ -9,7 +9,7 @@
 <p id="catalog-status" role="status" class="quiet">正在读取渲染清单…</p>
 <section id="empty" hidden><h2 id="empty-title">等待首个成品</h2><p id="empty-info">通过渲染校验的动作视频会出现在这里。</p></section>
 <div id="work" hidden><div class="picker"><label for="pick">选择成品</label><select id="pick"></select><button type="button" id="prev" aria-label="上一个成品">←</button><button type="button" id="next" aria-label="下一个成品">→</button></div>
-<div class="columns"><section class="player"><video id="video" controls playsinline muted loop preload="metadata"></video><div class="caption"><h2 id="title"></h2><p id="meta"></p><code id="task-id"></code></div></section>
+<div class="columns"><section class="player"><video id="video" controls playsinline autoplay muted loop preload="metadata"></video><div class="caption"><h2 id="title"></h2><p id="meta"></p><code id="task-id"></code></div></section>
 <form id="feedback"><h2>提交修改建议</h2><label for="name">填写人</label><input required id="name" maxlength="60" autocomplete="name" placeholder="你的名字">
 <label for="note">建议</label><textarea required id="note" maxlength="2500" rows="6" placeholder="哪个部位需要调整？动作里看到了什么？"></textarea>
 <label class="timer"><input type="checkbox" id="attach-time"><span>附上当前播放时间</span> <output id="clock">0:00</output></label>

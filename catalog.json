@@ -10,7 +10,7 @@
       "id": "T2",
       "planned": 100,
       "registered": 100,
-      "ready": 63
+      "ready": 64
     }
   ],
   "items": [
@@ -1068,6 +1068,19 @@
       "published_video": "media/cf9d86cb6ac39c086c24abba71ff9d7530cb5026e6b755d55020da32ea63cc73.mp4"
     },
     {
+      "id": "cotw-bear-v4-t2-007",
+      "number": "007",
+      "group": "T2",
+      "body": "美洲黑熊常规体",
+      "action": "由休息姿态起身",
+      "coat": "眼圈斑",
+      "groom": "R04",
+      "sha256": "2317fdaabe18f5556a4ca12728df511800ff48fd83a2335b12a22a4a42a00128",
+      "video": "/media/cotw-bear-v4-t2-007/2317fdaabe18f5556a4ca12728df511800ff48fd83a2335b12a22a4a42a00128.mp4",
+      "candidate_sha256": "04455caf43b490a0d094980f500f4eabc69aad013f3a76f1b40cb9bf2be4e409",
+      "published_video": "media/2317fdaabe18f5556a4ca12728df511800ff48fd83a2335b12a22a4a42a00128.mp4"
+    },
+    {
       "id": "cotw-bear-v4-t2-008",
       "number": "008",
       "group": "T2",
@@ -1809,5 +1822,5 @@
       "published_video": "media/0b79efeab8f07b6b84c2db9eb4e7b1565da24a23be97c0b8968ce165b8395009.mp4"
     }
   ],
-  "updated": "2026-12-08T02:24:06+00:00"
+  "updated": "2026-12-08T02:25:13+00:00"
 }
