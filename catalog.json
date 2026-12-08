@@ -2103,9 +2103,9 @@
       "groom": "R04",
       "action": "向前奔跑",
       "candidate_sha256": "d55a45461b9dc184e10e0b39a960d1908fe3e874084979fa51fdf1f8a40ef89d",
-      "sha256": "52fd559e7d50c1728b6d750e69d59312a984e5d49bcd39601beb69f83187453f",
-      "video": "/media/cotw-bear-v4-t2-087/52fd559e7d50c1728b6d750e69d59312a984e5d49bcd39601beb69f83187453f.mp4",
-      "published_video": "media/52fd559e7d50c1728b6d750e69d59312a984e5d49bcd39601beb69f83187453f.mp4"
+      "sha256": "a92ee2760fde370d870e606c0fdce3b3f99fb1a9baabdb554f379fddef866598",
+      "video": "/media/cotw-bear-v4-t2-087/a92ee2760fde370d870e606c0fdce3b3f99fb1a9baabdb554f379fddef866598.mp4",
+      "published_video": "media/a92ee2760fde370d870e606c0fdce3b3f99fb1a9baabdb554f379fddef866598.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-088",
@@ -2277,5 +2277,5 @@
       "published_video": "media/e9d0af152e091e53776696de2778effaccfe86b65813a382d9ea21ad2f284a79.mp4"
     }
   ],
-  "updated": "2026-12-08T09:44:06+00:00"
+  "updated": "2026-12-08T10:06:57+00:00"
 }
