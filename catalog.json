@@ -4,7 +4,7 @@
       "id": "T1",
       "planned": 75,
       "registered": 75,
-      "ready": 75
+      "ready": 74
     },
     {
       "id": "T2",
@@ -309,9 +309,9 @@
       "groom": "北极熊",
       "action": "向前奔跑",
       "candidate_sha256": "940cf4505119fae4c7b806121e37046172f1eed7577c198f61ec9637e26b7b3e",
-      "sha256": "8f1039942ba36e1f811a6e57265ada66f431d68a547245abbf4922a6ded67ee8",
-      "video": "/media/cotw-bear-v4-t1-23/8f1039942ba36e1f811a6e57265ada66f431d68a547245abbf4922a6ded67ee8.mp4",
-      "published_video": "media/8f1039942ba36e1f811a6e57265ada66f431d68a547245abbf4922a6ded67ee8.mp4"
+      "sha256": "8057ec93e6dd9fa02fd9c66d0ca6949194032f31954c458db7d2bc91f882aab1",
+      "video": "/media/cotw-bear-v4-t1-23/8057ec93e6dd9fa02fd9c66d0ca6949194032f31954c458db7d2bc91f882aab1.mp4",
+      "published_video": "media/8057ec93e6dd9fa02fd9c66d0ca6949194032f31954c458db7d2bc91f882aab1.mp4"
     },
     {
       "id": "cotw-bear-v4-t1-24",
@@ -884,19 +884,6 @@
       "sha256": "680392d9a562d963f268fcf418837c6795fb0c674dac4ce1668113cd57b7f802",
       "video": "/media/cotw-bear-v4-t1-67/680392d9a562d963f268fcf418837c6795fb0c674dac4ce1668113cd57b7f802.mp4",
       "published_video": "media/680392d9a562d963f268fcf418837c6795fb0c674dac4ce1668113cd57b7f802.mp4"
-    },
-    {
-      "id": "cotw-bear-v4-t1-68",
-      "group": "T1",
-      "number": "68",
-      "body": "眼镜熊",
-      "coat": "浅色",
-      "groom": "北极熊",
-      "action": "由休息姿态起身",
-      "candidate_sha256": "0ed9455a3ad9b09ee1cd65eaa96c2506d7b509ee2db981c5b40fc0b5989afd76",
-      "sha256": "4b304a35eff0f57297b0b154e588b59de34f1b4f3ef62cf4104f4c5e6c174470",
-      "video": "/media/cotw-bear-v4-t1-68/4b304a35eff0f57297b0b154e588b59de34f1b4f3ef62cf4104f4c5e6c174470.mp4",
-      "published_video": "media/4b304a35eff0f57297b0b154e588b59de34f1b4f3ef62cf4104f4c5e6c174470.mp4"
     },
     {
       "id": "cotw-bear-v4-t1-69",
@@ -1726,9 +1713,9 @@
       "groom": "R09",
       "action": "由休息姿态起身",
       "candidate_sha256": "dbacd3eff2f65b09a93e9344480d6afc1c0f0d2f7fcf65f78d74837e02299de7",
-      "sha256": "098116656e8e454bdbcdf2f6abddc9ecd66e716de6ac149f553d2831f08abf2f",
-      "video": "/media/cotw-bear-v4-t2-057/098116656e8e454bdbcdf2f6abddc9ecd66e716de6ac149f553d2831f08abf2f.mp4",
-      "published_video": "media/098116656e8e454bdbcdf2f6abddc9ecd66e716de6ac149f553d2831f08abf2f.mp4"
+      "sha256": "8860bae799dccaba4d4d616ee4872c7deb4517e4857dc756706c2c647db22182",
+      "video": "/media/cotw-bear-v4-t2-057/8860bae799dccaba4d4d616ee4872c7deb4517e4857dc756706c2c647db22182.mp4",
+      "published_video": "media/8860bae799dccaba4d4d616ee4872c7deb4517e4857dc756706c2c647db22182.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-058",
@@ -2277,5 +2264,5 @@
       "published_video": "media/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4"
     }
   ],
-  "updated": "2026-12-08T08:59:47+00:00"
+  "updated": "2026-12-08T09:10:27+00:00"
 }
