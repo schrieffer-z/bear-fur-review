@@ -10,7 +10,7 @@
       "id": "T2",
       "planned": 100,
       "registered": 100,
-      "ready": 95
+      "ready": 98
     }
   ],
   "items": [
@@ -1991,6 +1991,19 @@
       "published_video": "media/c160dbc8f7fe08295a87fe872977a11bf7abb39b9aba8e5deaf3758d6e83b5c2.mp4"
     },
     {
+      "id": "cotw-bear-v4-t2-078",
+      "group": "T2",
+      "number": "078",
+      "body": "灰熊",
+      "coat": "眼圈斑",
+      "groom": "R09",
+      "action": "原地进食",
+      "candidate_sha256": "e6c2bf0c0a2e94943cb40848b1bfc1a8ff2862de9dfa0a71d1d2d61dc169796b",
+      "sha256": "b8bae373273b12c4a70aa336bbb2df44dde0632c5e787b0755d035a53ce79b3b",
+      "video": "/media/cotw-bear-v4-t2-078/b8bae373273b12c4a70aa336bbb2df44dde0632c5e787b0755d035a53ce79b3b.mp4",
+      "published_video": "media/b8bae373273b12c4a70aa336bbb2df44dde0632c5e787b0755d035a53ce79b3b.mp4"
+    },
+    {
       "id": "cotw-bear-v4-t2-079",
       "group": "T2",
       "number": "079",
@@ -2199,6 +2212,19 @@
       "published_video": "media/de5fb6eace479fa4340d13b414d6601d42f820430133fda943f3a8f7e68ed289.mp4"
     },
     {
+      "id": "cotw-bear-v4-t2-096",
+      "group": "T2",
+      "number": "096",
+      "body": "眼镜熊",
+      "coat": "眼圈斑",
+      "groom": "R08",
+      "action": "向前慢跑",
+      "candidate_sha256": "ecb9a0590c37e0fb04541c48c430399c9e9cad428046289272e919e0b5d3e2b2",
+      "sha256": "d75ca36fade440b071c5dfbf5cb2f6923e31719516163fe285e10a22a36882dc",
+      "video": "/media/cotw-bear-v4-t2-096/d75ca36fade440b071c5dfbf5cb2f6923e31719516163fe285e10a22a36882dc.mp4",
+      "published_video": "media/d75ca36fade440b071c5dfbf5cb2f6923e31719516163fe285e10a22a36882dc.mp4"
+    },
+    {
       "id": "cotw-bear-v4-t2-097",
       "group": "T2",
       "number": "097",
@@ -2210,6 +2236,19 @@
       "sha256": "acf7c4769873b742f69e63bebe7a1a2a08d346f850ba860441c33cc3b3f2d656",
       "video": "/media/cotw-bear-v4-t2-097/acf7c4769873b742f69e63bebe7a1a2a08d346f850ba860441c33cc3b3f2d656.mp4",
       "published_video": "media/acf7c4769873b742f69e63bebe7a1a2a08d346f850ba860441c33cc3b3f2d656.mp4"
+    },
+    {
+      "id": "cotw-bear-v4-t2-098",
+      "group": "T2",
+      "number": "098",
+      "body": "眼镜熊",
+      "coat": "花斑",
+      "groom": "R09",
+      "action": "向前步行",
+      "candidate_sha256": "3d5d05163c4a9f8c0a864686f0020b1a80d8f0c72e89b15f933a2a841575220e",
+      "sha256": "fefc4d6667fbc46d79fa7cbcb1ec731c93d3d6fe1a84f4522cb5bb7ac5233ada",
+      "video": "/media/cotw-bear-v4-t2-098/fefc4d6667fbc46d79fa7cbcb1ec731c93d3d6fe1a84f4522cb5bb7ac5233ada.mp4",
+      "published_video": "media/fefc4d6667fbc46d79fa7cbcb1ec731c93d3d6fe1a84f4522cb5bb7ac5233ada.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-099",
@@ -2225,5 +2264,5 @@
       "published_video": "media/fae9364d24660b879cdc66f30fc5a19e31e60755189c4b300c9f4fb34ba20391.mp4"
     }
   ],
-  "updated": "2026-12-08T08:37:03+00:00"
+  "updated": "2026-12-08T08:41:23+00:00"
 }
