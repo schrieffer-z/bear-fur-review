@@ -23,9 +23,9 @@
       "groom": "大熊猫",
       "action": "警觉吠叫",
       "candidate_sha256": "7a739ec58bba05ff251d44a39f410c9360b0d6cf22b940565c03fc9f1e232740",
-      "sha256": "58fc22ff03b16466bac0932e9f8861520869a9cade0509d9a28da2cd2fc0209b",
-      "video": "/media/cotw-bear-v4-t1-01/58fc22ff03b16466bac0932e9f8861520869a9cade0509d9a28da2cd2fc0209b.mp4",
-      "published_video": "media/58fc22ff03b16466bac0932e9f8861520869a9cade0509d9a28da2cd2fc0209b.mp4"
+      "sha256": "3b0fbcc6ec16e9c1239b9d0e2f3e511b7b42dd401c372bba763dfca8121e23c9",
+      "video": "/media/cotw-bear-v4-t1-01/3b0fbcc6ec16e9c1239b9d0e2f3e511b7b42dd401c372bba763dfca8121e23c9.mp4",
+      "published_video": "media/3b0fbcc6ec16e9c1239b9d0e2f3e511b7b42dd401c372bba763dfca8121e23c9.mp4"
     },
     {
       "id": "cotw-bear-v4-t1-02",
@@ -1011,9 +1011,9 @@
       "groom": "R02",
       "action": "向左转九十度",
       "candidate_sha256": "17f936c2c19c8e55f0feb2bbac9b401c5dc160bc11fca43cc85986d92d2bf33e",
-      "sha256": "5c3e7e154eab992c110241dc6d36512eb9eb81c2655eb46844a0183686e4a6c5",
-      "video": "/media/cotw-bear-v4-t2-003/5c3e7e154eab992c110241dc6d36512eb9eb81c2655eb46844a0183686e4a6c5.mp4",
-      "published_video": "media/5c3e7e154eab992c110241dc6d36512eb9eb81c2655eb46844a0183686e4a6c5.mp4"
+      "sha256": "a64be3215767a76c68ee54bec96b95989dea80d3c908a202387621786f4d840a",
+      "video": "/media/cotw-bear-v4-t2-003/a64be3215767a76c68ee54bec96b95989dea80d3c908a202387621786f4d840a.mp4",
+      "published_video": "media/a64be3215767a76c68ee54bec96b95989dea80d3c908a202387621786f4d840a.mp4"
     },
     {
       "id": "cotw-bear-v4-t2-004",
@@ -2277,5 +2277,5 @@
       "published_video": "media/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4"
     }
   ],
-  "updated": "2026-12-08T09:13:37+00:00"
+  "updated": "2026-12-08T09:22:07+00:00"
 }
