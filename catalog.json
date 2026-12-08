@@ -10,7 +10,7 @@
       "id": "T2",
       "planned": 100,
       "registered": 100,
-      "ready": 98
+      "ready": 99
     }
   ],
   "items": [
@@ -2259,10 +2259,23 @@
       "groom": "R10",
       "action": "向左转九十度",
       "candidate_sha256": "157ff550bab15641e370df2bda4ac9379183ec686c222528bf2145cd8d2ee3c0",
-      "sha256": "fae9364d24660b879cdc66f30fc5a19e31e60755189c4b300c9f4fb34ba20391",
-      "video": "/media/cotw-bear-v4-t2-099/fae9364d24660b879cdc66f30fc5a19e31e60755189c4b300c9f4fb34ba20391.mp4",
-      "published_video": "media/fae9364d24660b879cdc66f30fc5a19e31e60755189c4b300c9f4fb34ba20391.mp4"
+      "sha256": "b3f3c628b0eb005b8b55094eec62551bf44fa0db85b3523e878aadc5641a5f02",
+      "video": "/media/cotw-bear-v4-t2-099/b3f3c628b0eb005b8b55094eec62551bf44fa0db85b3523e878aadc5641a5f02.mp4",
+      "published_video": "media/b3f3c628b0eb005b8b55094eec62551bf44fa0db85b3523e878aadc5641a5f02.mp4"
+    },
+    {
+      "id": "cotw-bear-v4-t2-100",
+      "group": "T2",
+      "number": "100",
+      "body": "眼镜熊",
+      "coat": "深黑",
+      "groom": "R10",
+      "action": "向前步行",
+      "candidate_sha256": "87b231fe0b0d7e1d9080416a1047041d55e1ee5994ce858d4f62c68a451142f2",
+      "sha256": "273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22",
+      "video": "/media/cotw-bear-v4-t2-100/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4",
+      "published_video": "media/273bc73d296124694ffd6f840197f5b88d9bdfa89abc91c181852d4e2038ca22.mp4"
     }
   ],
-  "updated": "2026-12-08T08:52:09+00:00"
+  "updated": "2026-12-08T08:59:47+00:00"
 }
